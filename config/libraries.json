@@ -1,0 +1,13 @@
+[
+  { "id": "flutter_bloc", "label": "Flutter_bloc", "pubPackage": "flutter_bloc", "repo": "felangel/bloc", "isNew": false },
+  { "id": "provider", "label": "Provider", "pubPackage": "provider", "repo": "rrousselGit/provider", "isNew": false },
+  { "id": "riverpod", "label": "Riverpod", "pubPackage": "flutter_riverpod", "repo": "rrousselGit/riverpod", "isNew": false },
+  { "id": "getx", "label": "GetX", "pubPackage": "get", "repo": "jonataslaw/getx", "isNew": false },
+  { "id": "flutter_redux", "label": "Flutter_redux", "pubPackage": "flutter_redux", "repo": "brianegan/flutter_redux", "isNew": false },
+  { "id": "get_it", "label": "GetIt", "pubPackage": "get_it", "repo": "flutter-it/get_it", "isNew": false },
+  { "id": "flutter_mobx", "label": "Flutter_mobx", "pubPackage": "flutter_mobx", "repo": "mobxjs/mobx.dart", "isNew": false },
+  { "id": "signals", "label": "Signals", "pubPackage": "signals", "repo": "rodydavis/signals.dart", "isNew": true },
+  { "id": "solidart", "label": "Solidart", "pubPackage": "flutter_solidart", "repo": "nank1ro/solidart", "isNew": true },
+  { "id": "watch_it", "label": "watch_it", "pubPackage": "watch_it", "repo": "flutter-it/watch_it", "isNew": true },
+  { "id": "state_beacon", "label": "Beacon", "pubPackage": "state_beacon", "repo": "zupat/dart_beacon", "isNew": true }
+]
