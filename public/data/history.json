@@ -943,9 +943,9 @@
         "solidart": {
           "docCoverage": 0.9279778393351801,
           "issueRatio": 0.9666666666666667,
-          "prRatio": 0.9863945578231292,
+          "prRatio": 0.9735099337748344,
           "openIssues": 2,
-          "openPrs": 2,
+          "openPrs": 4,
           "stars": 230,
           "likes": 83
         },
