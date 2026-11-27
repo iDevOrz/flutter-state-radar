@@ -97,9 +97,9 @@ export function TrendChart({ libraries, history, language }: TrendChartProps) {
       <LibraryToggles language={language} libraries={libraries} hidden={hidden} onToggle={toggle} onShowAll={() => setHidden(new Set())} />
 
       {rows.length === 0 ? (
-        <p className="text-muted-foreground py-16 text-center text-sm">{translate(language, '还没有这个指标的数据。', 'No data yet for this metric.')}</p>
+        <p key={metric.key} className="chart-enter text-muted-foreground py-16 text-center text-sm">{translate(language, '还没有这个指标的数据。', 'No data yet for this metric.')}</p>
       ) : (
-        <ChartContainer config={config} className="aspect-auto h-[400px] w-full">
+        <ChartContainer key={metric.key} config={config} className="chart-enter aspect-auto h-[400px] w-full">
           <LineChart data={rows} margin={{ top: 8, right: 16, left: 8 }}>
             <CartesianGrid vertical={false} />
             <XAxis
