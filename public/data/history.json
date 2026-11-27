@@ -870,9 +870,9 @@
       "libraries": {
         "flutter_bloc": {
           "docCoverage": 0.9470588235294117,
-          "issueRatio": 0.9773722627737226,
+          "issueRatio": 0.9766593727206418,
           "prRatio": 0.9867075664621677,
-          "openIssues": 62,
+          "openIssues": 64,
           "openPrs": 26,
           "stars": 12493,
           "likes": 8089

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:35:04.619Z",
+  "generatedAt": "2026-11-27T16:34:03.177Z",
   "libraries": [
     {
       "id": "flutter_bloc",
@@ -223,9 +223,9 @@
         }
       ],
       "issues": {
-        "open": 62,
+        "open": 64,
         "closed": 2678,
-        "ratio": 0.9773722627737226
+        "ratio": 0.9766593727206418
       },
       "pullRequests": {
         "open": 26,
@@ -2212,7 +2212,7 @@
         "version": "2.7.4",
         "publishedAt": "2026-05-21T14:30:26.776568Z"
       },
-      "lastPushAt": "2026-11-27T12:49:33Z",
+      "lastPushAt": "2026-11-27T16:21:32Z",
       "errors": []
     },
     {
