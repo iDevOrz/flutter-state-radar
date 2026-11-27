@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:33:06.828Z",
+  "generatedAt": "2026-11-27T13:35:04.619Z",
   "libraries": [
     {
       "id": "flutter_bloc",
@@ -726,7 +726,7 @@
         "ratio": 0.9887640449438202
       },
       "popularity": {
-        "stars": 7430,
+        "stars": 7431,
         "likes": 2921,
         "downloads30d": 4562971,
         "points": 140,
