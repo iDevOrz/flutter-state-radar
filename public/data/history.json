@@ -1178,6 +1178,111 @@
           "likes": 49
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "source": "daily",
+      "libraries": {
+        "flutter_bloc": {
+          "docCoverage": 0.9470588235294117,
+          "issueRatio": 0.9766593727206418,
+          "prRatio": 0.9862033725089423,
+          "openIssues": 64,
+          "openPrs": 27,
+          "stars": 12491,
+          "likes": 8089
+        },
+        "provider": {
+          "docCoverage": 0.9287749287749287,
+          "issueRatio": 0.9455676516329704,
+          "prRatio": 0.9629629629629629,
+          "openIssues": 35,
+          "openPrs": 9,
+          "stars": 5248,
+          "likes": 11015
+        },
+        "riverpod": {
+          "docCoverage": 0.9457547169811321,
+          "issueRatio": 0.935641367066134,
+          "prRatio": 0.9880239520958084,
+          "openIssues": 145,
+          "openPrs": 16,
+          "stars": 7433,
+          "likes": 2921
+        },
+        "getx": {
+          "docCoverage": 0.40777080062794346,
+          "issueRatio": 0.5731272294887039,
+          "prRatio": 0.8252279635258358,
+          "openIssues": 1077,
+          "openPrs": 115,
+          "stars": 11193,
+          "likes": 15606
+        },
+        "flutter_redux": {
+          "docCoverage": 0.9761904761904762,
+          "issueRatio": 0.9134615384615384,
+          "prRatio": 1,
+          "openIssues": 18,
+          "openPrs": 0,
+          "stars": 1637,
+          "likes": 574
+        },
+        "get_it": {
+          "docCoverage": 0.7708333333333334,
+          "issueRatio": 0.9787878787878788,
+          "prRatio": 1,
+          "openIssues": 7,
+          "openPrs": 0,
+          "stars": 1476,
+          "likes": 4733
+        },
+        "flutter_mobx": {
+          "docCoverage": 0.9426229508196722,
+          "issueRatio": 0.8920741989881956,
+          "prRatio": 0.9854469854469855,
+          "openIssues": 64,
+          "openPrs": 7,
+          "stars": 2464,
+          "likes": 720
+        },
+        "signals": {
+          "docCoverage": 0.895224518888097,
+          "issueRatio": 0.9372384937238494,
+          "prRatio": 0.8764044943820225,
+          "openIssues": 15,
+          "openPrs": 22,
+          "stars": 826,
+          "likes": 714
+        },
+        "solidart": {
+          "docCoverage": 0.9279778393351801,
+          "issueRatio": 0.9666666666666667,
+          "prRatio": 0.9735099337748344,
+          "openIssues": 2,
+          "openPrs": 4,
+          "stars": 229,
+          "likes": 83
+        },
+        "watch_it": {
+          "docCoverage": 0.8198757763975155,
+          "issueRatio": 1,
+          "prRatio": 1,
+          "openIssues": 0,
+          "openPrs": 0,
+          "stars": 187,
+          "likes": 214
+        },
+        "state_beacon": {
+          "docCoverage": 0.9349240780911063,
+          "issueRatio": 0.9615384615384616,
+          "prRatio": 1,
+          "openIssues": 1,
+          "openPrs": 0,
+          "stars": 47,
+          "likes": 49
+        }
+      }
     }
   ]
 }
